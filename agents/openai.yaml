@@ -1,0 +1,4 @@
+interface:
+  display_name: "法線圖驅動建模"
+  short_description: "從相機法線辨識稜谷與遮擋，控制各部件曲面並複查幾何與平滑法線"
+  default_prompt: "用 $normal-map-modeling 對照原圖與相機法線，找出這個部件的轉折、遮擋和需要保留的曲面。"
